@@ -131,7 +131,7 @@ export function Step1Token({ token, setToken }: Props) {
         <ToggleRow
           id="ext-permit"
           label="EIP-2612 permit"
-          desc="Gasless approvals via signatures."
+          desc="Don't charge the gas fee from the account."
           checked={token.permit}
           onChange={(v) => update("permit", v)}
         />
